@@ -13,7 +13,7 @@ The Prolight is a powerful light, that nicely fits into your pocket because it's
 - 0.87" OLED-Display
 - 3D printed case
 
-Without lense its beam will not reach very far, but it is perfect for example to search around in dark drawers or the trunk of your car or find the way from the house to the shed.  
+Without lens its beam will not reach very far, but it is perfect to search around in dark drawers or the trunk of your car or find the way from the house to the shed.  
 
 The MIMU can be used for powersaving and standby modes, a water level, games or a POV-display...
 
