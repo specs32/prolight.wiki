@@ -15,4 +15,6 @@ Without lense its beam will not reach very far, but it is perfect for example to
 
 The MIMU can be used for powersaving and standby modes, a water level, games or a POV-display...
 
+Bill of Materials in CSV : [BOM](./doc/out.csv)
+
 ![board](./img/kicad-board-front.png)
