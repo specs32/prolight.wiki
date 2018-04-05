@@ -1,1 +1,20 @@
-Welcome to the prolight wiki!
+## This is the Prolight WIKI
+
+
+The Prolight is a powerful light, that nicely fits into your pocket because it's flat like a phone ;) 
+
+# Main features :
+
+- Atmega 32U4 µ-Processor
+- Gyroscope and Accelerometer !
+- USB communication, programming and charging
+- 2400 mAh Lithium Battery (N7100)
+- 63 Pixel RGB Matrix (SK6812 MINI)
+- 3x 1 Watt Osram Oslon Power LEDs 
+- 0.87" OLED-Display
+- 3D printed case
+
+Without lense its beam will not reach very far, but it is perfect for example to search around in dark drawers or the trunk of your car or find the way from the house to the shed.  
+
+The MIMU can be used for powersaving and standby modes, a water level, games or a POV-display...
+
