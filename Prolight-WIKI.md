@@ -3,8 +3,10 @@ The Prolight is a powerful light, that nicely fits into your pocket because it's
 ## Main features :
 
 - Atmega 32U4 µ-Processor
+- 4 MBit extra Flash memory
 - Gyroscope and Accelerometer !
 - USB communication, programming and charging
+- JTAG and ISP breakout
 - 2400 mAh Lithium Battery (N7100)
 - 63 Pixel RGB Matrix (SK6812 MINI)
 - 3x 1 Watt Osram Oslon Power LEDs 
