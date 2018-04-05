@@ -1,4 +1,4 @@
-## This is the Prolight WIKI
+## This is the 
 
 
 The Prolight is a powerful light, that nicely fits into your pocket because it's flat like a phone ;) 
