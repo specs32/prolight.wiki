@@ -22,4 +22,5 @@ Bill of Materials in CSV : [BOM](./doc/out.csv)
 
 Gerber Zip : [Gerber Zip](./doc/modular_eside_rev11_gerber.zip)
 
-![board](./img/kicad-board-front.png)
+![eside](./img/kicad-board-front.png)
+![matrix](./img/kicad-board-matrix.png)
