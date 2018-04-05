@@ -1,9 +1,6 @@
-## This is the 
-
-
 The Prolight is a powerful light, that nicely fits into your pocket because it's flat like a phone ;) 
 
-# Main features :
+## Main features :
 
 - Atmega 32U4 µ-Processor
 - Gyroscope and Accelerometer !
